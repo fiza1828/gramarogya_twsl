@@ -1,0 +1,11 @@
+Listen 8081
+<VirtualHost *:8081>
+    ServerName localhost
+    DocumentRoot "c:/wamp64/www/gramarogya"
+    <Directory "c:/wamp64/www/gramarogya/">
+        Require local
+        FallbackResource /index.html
+    </Directory>
+    ProxyPass "/api" "http://127.0.0.1:3000/api"
+    ProxyPassReverse "/api" "http://127.0.0.1:3000/api"
+</VirtualHost>
