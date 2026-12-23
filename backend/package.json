@@ -1,0 +1,19 @@
+{
+  "name": "gram-arogya-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express + MySQL backend for Gram Arogya Rural Healthcare Appointment System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:users": "node scripts/seed-users.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "mysql2": "^3.12.0"
+  }
+}
