@@ -1,0 +1,16 @@
+GRAM AROGYA ON WAMPSERVER
+Needs: WampServer and Node.js (LTS).
+
+1. Copy the "gramarogya" folder to C:\ and copy "www\gramarogya" into C:\wamp64\www\
+2. Start WampServer. In phpMyAdmin import C:\gramarogya\sql\mysql_schema.sql, then seed.sql
+3. Apache > Apache modules: turn on proxy_module and proxy_http_module
+4. Apache > httpd-vhosts.conf: paste apache-vhost.txt at the bottom, save, Restart All Services
+5. In C:\gramarogya run create-demo-users.bat once, then start-backend.bat (keep it open)
+6. Open http://localhost:8081
+
+Logins: patient@gramarogya.org, staff@gramarogya.org, admin@gramarogya.org
+Password: Password@123
+
+Database error: set DB_PORT / DB_PASSWORD in C:\gramarogya\backend\.env
+After editing React code: in frontend run "npm install", "npm run build",
+then copy the contents of dist into C:\wamp64\www\gramarogya
